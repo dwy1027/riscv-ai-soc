@@ -1,0 +1,6 @@
+iCE40 synthesis was started with scripts/synth_fpga.sh ice40.
+Yosys synth_ice40 was still in optimization after about 20 minutes and was stopped.
+No iCE40 cell count from a completed synth_ice40 run is reported.
+The completed ECP5-25k flow already shows the reduced SoC does not fit:
+TRELLIS_COMB 91896/24288. An iCE40 HX8K is smaller than that ECP5, so it is not expected to fit either.
+Board-level timing/power: not measured.

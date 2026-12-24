@@ -1,0 +1,67 @@
+%Warning-WIDTHEXPAND: rtl/accel/nna_top.sv:158:19: Operator ADD expects 64 bits on the RHS, but RHS's VARREF 'rnd' generates 32 bits.
+                                                 : ... note: In instance 'soc_top.u_nna'
+  158 |       val = (prod + rnd) >>> shift_v;
+      |                   ^
+                      ... For warning description see https://verilator.org/warn/WIDTHEXPAND?v=5.020
+                      ... Use "/* verilator lint_off WIDTHEXPAND */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: rtl/accel/nna_top.sv:158:11: Operator ASSIGN expects 32 bits on the Assign RHS, but Assign RHS's SHIFTRS generates 64 bits.
+                                                : ... note: In instance 'soc_top.u_nna'
+  158 |       val = (prod + rnd) >>> shift_v;
+      |           ^
+%Warning-WIDTHEXPAND: rtl/soc/sram.sv:19:21: Operator ASSIGNW expects 32 bits on the Assign RHS, but Assign RHS's SEL generates 30 bits.
+                                           : ... note: In instance 'soc_top.u_sram'
+   19 |   wire [31:0] i_idx = i_addr[31:2];
+      |                     ^
+%Warning-WIDTHEXPAND: rtl/soc/sram.sv:20:21: Operator ASSIGNW expects 32 bits on the Assign RHS, but Assign RHS's SEL generates 30 bits.
+                                           : ... note: In instance 'soc_top.u_sram'
+   20 |   wire [31:0] d_idx = d_addr[31:2];
+      |                     ^
+Archive ar -rcs Vsoc_top__ALL.a Vsoc_top__ALL.o
+=== accelerator ===
+img 0 pred 7 label 7
+img 1 pred 2 label 2
+img 2 pred 1 label 1
+img 3 pred 0 label 0
+img 4 pred 4 label 4
+img 5 pred 1 label 1
+img 6 pred 4 label 4
+img 7 pred 9 label 9
+img 8 pred 6 label 5
+img 9 pred 9 label 9
+img 10 pred 0 label 0
+img 11 pred 6 label 6
+img 12 pred 9 label 9
+img 13 pred 0 label 0
+img 14 pred 1 label 1
+img 15 pred 5 label 5
+img 16 pred 9 label 9
+img 17 pred 7 label 7
+img 18 pred 3 label 3
+img 19 pred 4 label 4
+mode nna correct 19/20 cycles 1197974
+
+CYCLES 1201310 TOHOST 0x00000001 PC 0x00000044 UART_LEN 489
+=== software ===
+img 0 pred 7 label 7
+img 1 pred 2 label 2
+img 2 pred 1 label 1
+img 3 pred 0 label 0
+img 4 pred 4 label 4
+img 5 pred 1 label 1
+img 6 pred 4 label 4
+img 7 pred 9 label 9
+img 8 pred 6 label 5
+img 9 pred 9 label 9
+img 10 pred 0 label 0
+img 11 pred 6 label 6
+img 12 pred 9 label 9
+img 13 pred 0 label 0
+img 14 pred 1 label 1
+img 15 pred 5 label 5
+img 16 pred 9 label 9
+img 17 pred 7 label 7
+img 18 pred 3 label 3
+img 19 pred 4 label 4
+mode sw correct 19/20 cycles 15419987
+
+CYCLES 15423403 TOHOST 0x00000001 PC 0x00000044 UART_LEN 489

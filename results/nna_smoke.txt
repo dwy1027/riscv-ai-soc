@@ -1,0 +1,3 @@
+nna smoke passed cycles=48
+
+CYCLES 7063 TOHOST 0x00000001 PC 0x00000044 UART_LEN 28

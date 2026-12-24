@@ -1,0 +1,4 @@
+date_utc 2026-12-24T00:22:42Z
+verilator Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+yosys Yosys 0.33 (git sha1 2584903a060)
+gcc riscv64-unknown-elf-gcc (13.2.0-11ubuntu1+12) 13.2.0

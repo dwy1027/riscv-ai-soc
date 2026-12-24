@@ -1,0 +1,55 @@
+Commands and measured results. Raw logs are the other files in this directory.
+
+ISA tests:
+  make isa
+  ISA tests passed
+  CYCLES 1459 TOHOST 0x00000001
+
+Accelerator smoke:
+  make nna
+  nna smoke passed cycles=48
+  CYCLES 7063 TOHOST 0x00000001
+
+Hello:
+  make hello
+  hello from rv32im soc
+  CYCLES 831 TOHOST 0x00000001
+
+ISS co-simulation:
+  python3 python/iss.py build/hello.bin
+  hello from rv32im soc
+  ISS_STEPS 308 TOHOST 0x00000001
+
+Dhrystone-style kernel:
+  make dhry
+  dhry_lite n=2000 result=726103833 cycles=29029
+
+MNIST:
+  make mnist-train
+  float_test_accuracy 0.961200
+  int8_golden_test_accuracy 0.961200
+  int8_golden_correct 9612
+  int8_golden_total 10000
+  make mnist
+  mode nna correct 19/20 cycles 1197974
+  mode sw correct 19/20 cycles 15419987
+  RTL predictions on the 20-image subset match the golden model.
+
+Yosys generic:
+  bash scripts/synth_yosys.sh
+  core cells 28355
+  reduced SoC cells 296134
+
+ECP5-25k:
+  bash scripts/synth_fpga.sh ecp5
+  LUT4 73994
+  TRELLIS_FF 9594
+  MULT18X18D 31
+  nextpnr TRELLIS_COMB 91896/24288
+  nextpnr MULT18X18D 31/28
+  placement failed
+
+iCE40:
+  synthesis started and stopped before completion; see fpga_ice40/status.txt
+
+Board timing/power: not measured
