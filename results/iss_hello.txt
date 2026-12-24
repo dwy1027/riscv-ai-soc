@@ -1,0 +1,2 @@
+hello from rv32im soc
+ISS_STEPS 308 TOHOST 0x00000001

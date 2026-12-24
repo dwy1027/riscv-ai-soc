@@ -1,0 +1,40 @@
+Info: port u_sram.d_addr_LUT4_Z_6_C_LUT4_Z_C_LUT4_Z.D, connected to net 'cpu_sram_we_LUT4_B_C[0]', has negative timing budget of -3.944000ns
+Info: port u_sram.d_addr_LUT4_Z_7_C_LUT4_Z_C_LUT4_Z.D, connected to net 'cpu_sram_we_LUT4_B_C[0]', has negative timing budget of -3.944000ns
+Info: port u_sram.d_addr_LUT4_Z_8_C_LUT4_Z_C_LUT4_Z.D, connected to net 'cpu_sram_we_LUT4_B_C[0]', has negative timing budget of -3.944000ns
+Info: port u_sram.d_addr_LUT4_Z_9_C_LUT4_Z_C_LUT4_Z.D, connected to net 'cpu_sram_we_LUT4_B_C[0]', has negative timing budget of -3.944000ns
+Info: port u_sram.d_addr_LUT4_Z_C_LUT4_Z_C_LUT4_Z.D, connected to net 'cpu_sram_we_LUT4_B_C[0]', has negative timing budget of -3.981000ns
+Info: Checksum: 0xb918dbe3
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:    76/  197    38%
+Info: 	                DCCA:     1/   56     1%
+Info: 	              DP16KD:     0/   56     0%
+Info: 	          MULT18X18D:    31/   28   110%
+Info: 	              ALU54B:     0/   14     0%
+Info: 	             EHXPLLL:     0/    2     0%
+Info: 	             EXTREFB:     0/    1     0%
+Info: 	                DCUA:     0/    1     0%
+Info: 	           PCSCLKDIV:     0/    2     0%
+Info: 	             IOLOGIC:     0/  128     0%
+Info: 	            SIOLOGIC:     0/   69     0%
+Info: 	                 GSR:     0/    1     0%
+Info: 	               JTAGG:     0/    1     0%
+Info: 	                OSCG:     0/    1     0%
+Info: 	               SEDGA:     0/    1     0%
+Info: 	                 DTR:     0/    1     0%
+Info: 	             USRMCLK:     0/    1     0%
+Info: 	             CLKDIVF:     0/    4     0%
+Info: 	           ECLKSYNCB:     0/   10     0%
+Info: 	             DLLDELD:     0/    8     0%
+Info: 	              DDRDLL:     0/    4     0%
+Info: 	             DQSBUFM:     0/    8     0%
+Info: 	     TRELLIS_ECLKBUF:     0/    8     0%
+Info: 	        ECLKBRIDGECS:     0/    2     0%
+Info: 	                DCSC:     0/    2     0%
+Info: 	          TRELLIS_FF:  9594/24288    39%
+Info: 	        TRELLIS_COMB: 91896/24288   378%
+Info: 	        TRELLIS_RAMW:  1024/ 3036    33%
+
+Info: Placed 0 cells based on constraints.
+ERROR: Unable to place cell 'u_sram.d_wdata_PFUMX_Z_9_C0_LUT4_Z_1_D_LUT4_D_Z_LUT4_Z_1_A_LUT4_Z_A_LUT4_Z_3_A_LUT4_Z_2_A_LUT4_Z_2_A_LUT4_Z_2', no BELs remaining to implement cell type 'TRELLIS_COMB'
+0 warnings, 1 error

@@ -1,0 +1,7 @@
+float_test_accuracy 0.961200
+int8_golden_test_accuracy 0.961200
+int8_golden_correct 9612
+int8_golden_total 10000
+scale1 23 shift1 16
+scale2 203 shift2 16
+x_scale 0.007874015748031496 w1_scale 0.004673285747137595 h_scale 0.10287971196212167 w2_scale 0.006332301248715619
